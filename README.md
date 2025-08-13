@@ -3048,3 +3048,4 @@ const sorted = decorated.map(item => item.value);
 console.log(sorted); // [10, 20, 30, 40]
 "# javascript" 
 "# javascript" 
+"# javascript" 
